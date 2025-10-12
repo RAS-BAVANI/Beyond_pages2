@@ -197,3 +197,14 @@ body.dark-mode .contact-form textarea {
 body.dark-mode .contact-form button {
     background-color: #6a11cb;
 }
+
+.banner {
+    width: 100%;
+}
+
+.banner img {
+    width: 700px;
+    height: 300px;
+    display: block;
+    margin-left:10%;
+}
